@@ -13,6 +13,16 @@ else
      echo "Ok: Disk ${usage}% used"
 fi
 
+mem=$(free | awk '/Mem:/ {printf "%d",$3/$2*100}')
+if [ $mem -gt 80 ]; then
+   echo "WARNING: Memory ${mem}% used"
+else
+   echo "OK: Memory ${mem}% used"
+fi
 
+echo "___ Log Errors ___"
+cd "$(dirname "$0")"
+errors=$(grep -c ERROR app.log)
+echo "Error count: $errors"
 
 
