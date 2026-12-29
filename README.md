@@ -1,7 +1,7 @@
 # Server Health Monitor
 
-Bash script that reports disk and memory usage.
-Warns when disk usage is above 80%
+Bash script that monitors disk and memory usage, counts errors in a log file and warns when disk or memory usage is above 80%.
+Can be scheduled hourly with cron
 
 ## How to run 
 ```
