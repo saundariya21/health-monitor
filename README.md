@@ -1,9 +1,10 @@
-#Server Health Monitor
+# Server Health Monitor
 
 Bash script that reports disk and memory usage.
-warns whendisk usage is above 80%
+Warns when disk usage is above 80%
 
-##How to run 
+## How to run 
+```
 chmod 755 health.sh
 ./health.sh
-
+```
