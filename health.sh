@@ -22,7 +22,11 @@ fi
 
 echo "___ Log Errors ___"
 cd "$(dirname "$0")"
-errors=$(grep -c ERROR app.log)
-echo "Error count: $errors"
+if [ -f app.log ]; then
+   errors=$(grep -c ERROR app.log)
+   echo "Error count: $errors"
+else
+   echo "app.log not found"
+fi
 
 
