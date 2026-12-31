@@ -8,3 +8,9 @@ Can be scheduled hourly with cron
 chmod 755 health.sh
 ./health.sh
 ```
+## Run with Docker
+
+```
+docker build -t health-monitor .
+docker run --rm health-monitor
+```
